@@ -1,33 +1,23 @@
-# Phonebook – CI/CD Pipeline
+# Full Stack Open – Part 11: CI/CD
 
-This repository contains the Phonebook application developed as part of the Full Stack Open course Task 21, extended with an automated CI/CD pipeline using GitHub Actions and Fly.io.
+This repository contains my solutions for the CI/CD exercises from Part 11 of the Full Stack Open course, provided by the University of Helsinki.
 
-## URL Application
+## Related Repositories
 
-[Phonebook – Backend](https://phonebook-backend-small-moonbeam-5457.fly.dev/)
+### Pokedex CI/CD Repository
 
-## CI/CD Pipeline
+[https://github.com/XxCharlyRuzxX/fs-ci-cd-pokedex](https://github.com/XxCharlyRuzxX/fs-ci-cd-pokedex)
 
-The deployment pipeline is implemented using GitHub Actions and includes the following stages:
+### Phonebook CI/CD Repository
 
-1. **Build and Test**
-   - Install backend and frontend dependencies.
-   - Run linting checks.
-   - Execute automated tests.
-   - Build the frontend.
+[https://github.com/XxCharlyRuzxX/fs-ci-cd-pipeline](https://github.com/XxCharlyRuzxX/fs-ci-cd-pipeline)
 
-2. **Deployment**
-   - Deploy the application to Fly.io.
-   - Deployment only runs after the build and tests succeed.
+## Deployed Applications
 
-3. **Notifications**
-   - Send success or failure notifications to Discord.
+### Pokedex
 
-4. **Versioning**
-   - Automatically generate version tags after successful deployments.
+[https://fs-pokedex-vivid-coastline-6851.fly.dev/](https://fs-pokedex-vivid-coastline-6851.fly.dev/)
 
-## Health Check
+### Phonebook
 
-A separate GitHub Actions workflow periodically checks the availability of the deployed application through an HTTP GET request.
-
-It can also be triggered manually using `workflow_dispatch`.
+[https://phonebook-backend-small-moonbeam-5457.fly.dev/](https://phonebook-backend-small-moonbeam-5457.fly.dev/)
